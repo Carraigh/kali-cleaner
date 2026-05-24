@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=2.0
+Type=Application
+Name=Kali Cleaner
+Comment=Графическая утилита для очистки и оптимизации Kali Linux
+Exec=/home/neadmin/kali-cleaner/kali-cleaner.sh
+Icon=utilities-terminal
+Terminal=false
+StartupNotify=true
+Categories=Utility;System;
+Keywords=cleaner;cleanup;optimize;ssd;hdd;kali;
